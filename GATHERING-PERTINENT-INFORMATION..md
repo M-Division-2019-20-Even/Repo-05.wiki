@@ -32,8 +32,32 @@ This robot was built in singapore and took part in robotic games 2005.The robot 
 The robot was built by robotics club IIT Bombay.It takes snapshots before every move through a webcam and detects/classifies the coins as black/white using Image Processing. Using an algorithm it decides all possible shots and selects the best one!
 
 4.Carrom Robot at Bennett University
+![CARROM BOT](https://github.com/M-Division-2019-20-Even/Repo-05/blob/master/4009b0e6-7fb6-4ed4-8d90-8cc5c2a5a5aa.jpg)
 
+The robot consists of wheels which are run by motors which in turn are controlled by a motordriver connected to arduino.Stepper motors are used to rotate the mechanical hand at specified angle,another motor is used to control the actuator which hits the striker and coin.
 
+ 
+# REFERENCE
+1. SAM the carrom playing Bot
 
+Carrom Playing Robot - Singapore Robotic Games 2005.AVI ...
 
-REFERENCE
+https://www.youtube.com › watch
+
+2.Laser guided carrom playing Robot
+
+Laser Guided Carrom Playing Bot - YouTube
+
+https://www.youtube.com › watch
+
+3.carrom playing bot.
+
+Carrom Playing Bot: CS1.6 - YouTube
+
+https://www.youtube.com › watch
+
+4.Carrom Robot at Bennett University
+
+ROBO CARROM | TECHNOBOTS | @Bennett University ...
+
+https://www.youtube.com › watch
