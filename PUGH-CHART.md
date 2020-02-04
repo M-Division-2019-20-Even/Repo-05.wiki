@@ -61,7 +61,7 @@
 # Design Idea 4
 |Objective|Score given|Justification|
 |-|-|-|
-|semi automatic|0|it is |
-| user friendly|0|As all the user controls are on the bot, it is more user friendly compared to datum |
-| portable|--|As all the components are fixed with the bot, the  bot is more portable compared to datum|
-|light weight|-|Due to use of unessential excessive components, the bot looks too crowded than datum| 
+|semi automatic|0|it is equally automated as datum  |
+| user friendly|0|it is equally  user friendly compared to datum |
+| portable|--|not as portable as datum because it has a slider mechanism|
+|light weight|-|heavy as it is made up of slider mechanism| 
