@@ -1,26 +1,26 @@
 # PUGH CHART
 |Sl No.|Objectives|
 |-|-|
-
+|01|Robot should be semi-automatic.|
+|02|Robot should be user-friendly|
+|03|Robot should be portable|
+|04|Robot should be of light weight|
 
 ## Weights assigned to prioritized objectives
-|Objectives|Weightage|Justification|
-|-|-|-|
-|Musical bot has to be automated|9|A highly automated bot requires minimum human interference, hence is given a high priority|
-|Musical bot has to be user friendly|8|A user friendly bot interacts in the best way with the client and thus is given a high priority|
-|Musical bot has to be portable|6|The bot has to be portable enough to be carried and placed near the drum|
-|Musical bot should be able to switch between the tunes in minimum possible time|7|A large time delay is not appreciable, as it shows the lack of efficient use of motors, hence should be taken care of.|
-|Musical bot should use minimum required materials and not look too crowded.|5|A too crowded bot with unnecessary components is not aesthetic and also increases some junk load on the motors, with cost.| 
-
+|Objectives|Weightage|
+|-|-|
+|Robot should be semi-automatic.|9|
+|Robot should be user-friendly|6|
+|Robot should be portable|7|
+|Robot should be of light weight|5|
 
 ## PUGH Chart
 |Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |--------------|-------------|-----------------|-----------------|-----------------|-----------------|
-|automation|9|datum|++|-|-|
-|user friendly|8|Datum|++|-|+|
-|portable|6|Datum|+|-|+|
-|ability to switch between tunes in minimum possible time|7|Datum|+|++|++|
-|use minimum required materials and not look too crowded|5|Datum|++|--|--|
-|+Score|-|0|57|14|28|
-|-Score|-|0|0|33|19|
-|Total|-|0|57|-19|9|
+|semi automatic|9|datum|++|0|0|
+|user friendly|6|Datum|++|0|0|
+|portable|7|Datum|+|-|--|
+|light weight|5|Datum|-|-|-|
+|+Score|-|0|37|0|0|
+|-Score|-|0|5|12|-19|
+|Total|-|0|32|-12|-19|
