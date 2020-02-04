@@ -43,7 +43,7 @@
 |-|-|-|
 |semi automatic|++|As it uses an external device for indication and control sub systems completely, it is most automated model|
 | user friendly|++|It is more user friendly as the user can just operate the entire bot on a phone |
-| portable|+|The bot is equally portable to the datum|
+| portable|+|The bot is more portable to the datum|
 |light weight|+|the robot is light weight as it is made up of spring mechanism and light weight structure| 
 
 
