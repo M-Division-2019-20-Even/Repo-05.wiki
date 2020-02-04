@@ -18,7 +18,7 @@ Welcome to the Repo-05 wiki!
 
 ![SAM the carrom playing robot](https://i.ytimg.com/vi/jHkRSSSksBA/hqdefault.jpg)
 
-This robot was built in singapore and took part in robotic games 2005.The robot is made up of a metallic structure and houses artisicial intelligence technology.The mechanical hand is made up of geared motors and actuators which help to hit the coins using the striker.
+This robot was built in singapore and took part in robotic games 2005.The robot is made up of a metallic structure and houses artificial intelligence technology.The mechanical hand is made up of geared motors and actuators which help to hit the coins using the striker.
 
 2.Laser guided carrom playing Robot
 
