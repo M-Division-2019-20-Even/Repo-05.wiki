@@ -1,10 +1,6 @@
 # PUGH CHART
 |Sl No.|Objectives|
-|1.|Musical bot has to be automated|
-|2.|Musical bot has to be user friendly|
-|3.|Musical bot has to be portable|
-|4.|Musical bot should be able to switch between the tunes in minimum possible time|
-|5.|Musical bot should use minimum required materials and not look too crowded.|
+|-|-|
 
 
 ## Weights assigned to prioritized objectives
