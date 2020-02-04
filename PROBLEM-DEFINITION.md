@@ -26,9 +26,9 @@ Need statement : There is a robotic carrom competition organized in the KLETECH 
 |SL.No|Objectives|
 |-|-|
 |01|Robot should be semi-automatic.|
-|02|Robot should be user-friendly|
-|03|Robot should be portable|
-|04|Robot should be of light weight|
+|02|Robot should be attached to one side of the board|
+|03|Robot should hit the striker from different angles|
+|04|Robot should should work for one game |
 
 
 ## 1.4 Constraints
