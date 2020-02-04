@@ -1,0 +1,4 @@
+# TEAM DETAILS
+1. Aditi.V.Angadi      1337
+2. Akshatha N K        1314
+3. Mohammad Ayan Khan
