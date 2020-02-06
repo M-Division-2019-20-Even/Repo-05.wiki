@@ -2,25 +2,25 @@
 |Sl No.|Objectives|
 |-|-|
 |01|Robot should be semi-automatic.|
-|02|Robot should be user-friendly|
-|03|Robot should be portable|
-|04|Robot should be of light weight|
+|02|Robot hits the striker at different angles|
+|03|Robot is attached to one side of the board |
+|04|Robot manufactured should be of low cost|
 
 ## Weights assigned to prioritized objectives
 |Objectives|Weightage|
 |-|-|
-|Robot should be semi-automatic.|9|
-|Robot should be user-friendly|6|
-|Robot should be portable|7|
-|Robot should be of light weight|5|
+| semi-automatic.|9|
+|hit the striker at different angles|8|
+|attached to one side of the board|4|
+| cost|6|
 
 ## PUGH Chart
 |Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |--------------|-------------|-----------------|-----------------|-----------------|-----------------|
 |semi automatic|9|datum|++|0|0|
-|user friendly|6|Datum|++|0|0|
-|portable|7|Datum|+|+|--|
-|light weight|5|Datum|+|-|-|
+|strike at different angles|8|Datum|++|0|0|
+|attaches to side of board|4|Datum|+|+|--|
+|cost|6|Datum|+|-|-|
 |+Score|-|0|42|7|0|
 |-Score|-|0|0|5|-19|
 |Total|-|0|42|2|-19|
