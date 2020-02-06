@@ -28,7 +28,7 @@ Need statement : There is a robotic carrom competition organized in the KLETECH 
 |01|Robot should be semi-automatic.|
 |02|Robot should be attached to one side of the board|
 |03|Robot should hit the striker from different angles|
-|04|Robot   |
+|04|Robot manufactured should be of low cost   |
 
 
 ## 1.4 Constraints
@@ -49,7 +49,7 @@ Need statement : There is a robotic carrom competition organized in the KLETECH 
 |05|Robot should hit the target with impact force|
 
 ## 1.6 Problem definition 
- Design a semi-automatic carrom robot,which is able to compete in a match of carrom with the other device .
+ Design a semi-automatic carrom robot,which is able to compete in a match of carrom with the other device.The robot is attached to one side of the board and is able to hit the striker at different angles.
 Robot should be of size of 25 *25 * 25 cm,size of the carrom board should be of 75 *75 cm.
 Budget to build the robot should be within Rs .4000,the duration to make the robot ready is within 3 months.Robot should hold the carromboard,the striker and also move on carromboard.
 Robot should rotate as per  user instructions and also hit the striker with impact force.
