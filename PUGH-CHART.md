@@ -17,14 +17,14 @@
 ## PUGH Chart
 |Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |--------------|-------------|-----------------|-----------------|-----------------|-----------------|
-|semi automatic|9|datum|0|+|+|
-|strike at different angles|8|Datum|++|0|0|
-|attaches to side of board|4|Datum|+|+|--|
-|cost|6|Datum|+|-|-|
-|+Score|-|0|42|7|0|
-|-Score|-|0|0|5|-19|
-|Total|-|0|42|2|-19|
-##  The Best Concept selected is: Design Idea 2
+|semi automatic|9|datum|0|0|0|
+|strike at different angles|8|Datum|+|++|+|
+|attached to side of board|4|Datum|-|-|+|
+|cost|6|Datum|+|++|-|
+|+Score|-|0|14|28|12|
+|-Score|-|0|4|4|-6|
+|Total|-|0|10|24|6|
+##  The Best Concept selected is: Design Idea 3
 
 # Justifications:
 
