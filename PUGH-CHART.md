@@ -17,7 +17,7 @@
 ## PUGH Chart
 |Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |--------------|-------------|-----------------|-----------------|-----------------|-----------------|
-|semi automatic|9|datum|++|0|0|
+|semi automatic|9|datum|0|+|+|
 |strike at different angles|8|Datum|++|0|0|
 |attaches to side of board|4|Datum|+|+|--|
 |cost|6|Datum|+|-|-|
