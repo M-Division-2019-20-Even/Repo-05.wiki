@@ -1,10 +1,12 @@
 # SUB-SYSTEM DIVISION
 |SUB-SYSTEM|3-D MODEL|CIRCUIT DIAGRAM|BILL OF MATERIALS|FLOWCHART|NAME|
 |-|-|-|-|-|-|
-|CONTROL|yes|yes|yes|no|AYAN|
+|CONTROL|yes|yes|yes|yes|AYAN|
 |MOVEMENT|yes|yes|yes|yes|AKSHATHA|
 |STRIKING|yes|yes|yes|yes|ROHAN|
-|ANGLE CHANGE|yes|no|yes|yes|ADITI|
+|ANGLE CHANGE|yes|no|yes|no|ADITI|
 
 
 # SUB-SYSTEM 1: MOVEMENT UNIT
+![](https://github.com/M-Division-2019-20-Even/Repo-05/blob/master/Screenshot%20(39).png)
+# SUB-SYSTEM 2: STRIKING UNIT
