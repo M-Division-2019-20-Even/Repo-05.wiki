@@ -30,3 +30,5 @@
 ![](https://github.com/M-Division-2019-20-Even/Repo-05/blob/master/Screenshot%20(43).png)
 
 # CIRCUIT DIAGRAM FOR THE WHOLE MODEL
+
+![](https://github.com/M-Division-2019-20-Even/Repo-05/blob/master/FINALCKT.jpg)
