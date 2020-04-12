@@ -10,3 +10,4 @@
 # SUB-SYSTEM 1: MOVEMENT UNIT
 ![](https://github.com/M-Division-2019-20-Even/Repo-05/blob/master/Screenshot%20(39).png)
 # SUB-SYSTEM 2: STRIKING UNIT
+![](https://github.com/M-Division-2019-20-Even/Repo-05/blob/master/Screenshot%20(40).png)
