@@ -26,5 +26,7 @@
 ![](https://github.com/M-Division-2019-20-Even/Repo-05/blob/master/CKT3.jpg)
 
 # ASSEMBLED 3-D MODEL
-
+![](https://github.com/M-Division-2019-20-Even/Repo-05/blob/master/Screenshot%20(44).png)
 ![](https://github.com/M-Division-2019-20-Even/Repo-05/blob/master/Screenshot%20(43).png)
+
+# CIRCUIT DIAGRAM FOR THE WHOLE MODEL
