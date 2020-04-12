@@ -9,6 +9,9 @@
 
 # SUB-SYSTEM 1: MOVEMENT UNIT
 ![](https://github.com/M-Division-2019-20-Even/Repo-05/blob/master/Screenshot%20(39).png)
+# CIRCUIT DIAGRAM
+
+![](https://github.com/M-Division-2019-20-Even/Repo-05/blob/master/CKT2.jpg)
 # SUB-SYSTEM 2: STRIKING UNIT
 ![](https://github.com/M-Division-2019-20-Even/Repo-05/blob/master/Screenshot%20(40).png)
 # CIRCUIT DIAGRAM
