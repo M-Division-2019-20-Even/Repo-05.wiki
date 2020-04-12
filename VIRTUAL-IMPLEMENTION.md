@@ -1,4 +1,10 @@
 # SUB-SYSTEM DIVISION
 |SUB-SYSTEM|3-D MODEL|CIRCUIT DIAGRAM|BILL OF MATERIALS|FLOWCHART|NAME|
-|CONTROL|yes|yes|yes|yes|
-|
+|-|-|-|-|-|-|
+|CONTROL|yes|yes|yes|no|AYAN|
+|MOVEMENT|yes|yes|yes|yes|AKSHATHA|
+|STRIKING|yes|yes|yes|yes|ROHAN|
+|ANGLE CHANGE|yes|no|yes|yes|ADITI|
+
+
+# SUB-SYSTEM 1: MOVEMENT UNIT
