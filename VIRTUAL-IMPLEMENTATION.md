@@ -21,3 +21,8 @@
 ![](https://github.com/M-Division-2019-20-Even/Repo-05/blob/master/Screenshot%20(41).png)
 # SUB-SYSTEM 4: CONTROL OF ROBOT
 ![](https://github.com/M-Division-2019-20-Even/Repo-05/blob/master/Screenshot%20(42).png)
+# CIRCUIT DIAGRAM
+
+![](https://github.com/M-Division-2019-20-Even/Repo-05/blob/master/CKT3.jpg)
+
+# ASSEMBLED 3-D MODEL
