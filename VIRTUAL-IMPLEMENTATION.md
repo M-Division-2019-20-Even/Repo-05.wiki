@@ -40,3 +40,6 @@
 # CIRCUIT DIAGRAM FOR THE WHOLE MODEL
 
 ![](https://github.com/M-Division-2019-20-Even/Repo-05/blob/master/FINALCKT.jpg)
+# FLOWCHART FOR THE WHOLE MODEL
+
+![](https://github.com/M-Division-2019-20-Even/Repo-05/blob/master/FLOWCHART4.jpg)
