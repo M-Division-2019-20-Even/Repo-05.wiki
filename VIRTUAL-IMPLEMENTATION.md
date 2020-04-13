@@ -44,6 +44,7 @@
 
 ![](https://github.com/M-Division-2019-20-Even/Repo-05/blob/master/FLOWCHART4.jpg)
 
-# FOLDER CONTAINING THE WHOLE 3-D MODEL
+# BILL OF MATERIALS
 
-![](https://github.com/M-Division-2019-20-Even/Repo-05/blob/master/carrom%20robot.zip)
+![](https://github.com/M-Division-2019-20-Even/Repo-05/blob/master/Screenshot%20(46).png)
+
