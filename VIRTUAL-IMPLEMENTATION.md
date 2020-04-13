@@ -12,11 +12,17 @@
 # CIRCUIT DIAGRAM
 
 ![](https://github.com/M-Division-2019-20-Even/Repo-05/blob/master/CKT2.jpg)
+# FLOWCHART
+
+![](https://github.com/M-Division-2019-20-Even/Repo-05/blob/master/flowchart1.jpg)
 # SUB-SYSTEM 2: STRIKING UNIT
 ![](https://github.com/M-Division-2019-20-Even/Repo-05/blob/master/Screenshot%20(40).png)
 # CIRCUIT DIAGRAM
 
 ![](https://github.com/M-Division-2019-20-Even/Repo-05/blob/master/CKT1.jpg)
+# FLOWCHART
+
+
 # SUB-SYSTEM 3: ANGLE CHANGE
 ![](https://github.com/M-Division-2019-20-Even/Repo-05/blob/master/Screenshot%20(41).png)
 # SUB-SYSTEM 4: CONTROL OF ROBOT
